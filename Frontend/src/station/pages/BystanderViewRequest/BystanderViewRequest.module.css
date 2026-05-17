@@ -1,0 +1,269 @@
+/* ================= PAGE ================= */
+.page {
+  min-height: 100vh;
+  padding: 110px 25px 60px;
+  background:
+    radial-gradient(circle at top left,#1e293b,#020617),
+    linear-gradient(135deg,#020617,#0f172a);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ================= TITLE ================= */
+h3 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg,#22c55e,#06b6d4,#38bdf8);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* ================= CONTAINER ================= */
+.listContainer {
+  width: 100%;
+  max-width: 1350px;
+
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(22px);
+
+  border-radius: 22px;
+  padding: 30px;
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  box-shadow:
+      0 30px 80px rgba(0,0,0,0.7),
+      inset 0 0 40px rgba(255,255,255,0.03);
+
+  overflow-x: auto;
+  transition: 0.4s;
+}
+
+/* ================= TABLE ================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* ================= HEADER ================= */
+thead {
+  background: rgba(255,255,255,0.08);
+}
+
+th {
+  padding: 15px;
+  font-size: 13px;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: #cbd5f5;
+}
+
+/* ================= BODY ================= */
+td {
+  padding: 14px;
+  font-size: 14px;
+}
+
+/* ROW STYLE */
+tbody tr {
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  transition: all 0.35s ease;
+}
+
+/* HOVER MAGIC */
+tbody tr:hover {
+  background: rgba(56,189,248,0.08);
+  transform: scale(1.01);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* ================= USER IMAGE ================= */
+.userImg {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  border: 2px solid transparent;
+  background:
+      linear-gradient(#020617,#020617) padding-box,
+      linear-gradient(135deg,#22c55e,#06b6d4) border-box;
+
+  transition: 0.3s;
+}
+
+.userImg:hover {
+  transform: scale(1.1);
+}
+
+/* ================= STATUS ================= */
+.status {
+  padding: 7px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-block;
+  animation: fadeIn 0.4s ease;
+}
+
+/* PENDING */
+.pending {
+  background: rgba(250,204,21,0.15);
+  color: #facc15;
+  box-shadow: 0 0 10px rgba(250,204,21,0.4);
+}
+
+/* ACCEPTED */
+.accepted {
+  background: rgba(34,197,94,0.15);
+  color: #22c55e;
+  box-shadow: 0 0 12px rgba(34,197,94,0.5);
+}
+
+/* REJECTED */
+.rejected {
+  background: rgba(239,68,68,0.15);
+  color: #ef4444;
+  box-shadow: 0 0 12px rgba(239,68,68,0.5);
+}
+
+/* ================= REMARK INPUT ================= */
+.remarkInput {
+  padding: 9px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.25);
+
+  background: rgba(255,255,255,0.06);
+  color: white;
+  outline: none;
+  width: 150px;
+
+  transition: 0.3s;
+}
+
+.remarkInput:focus {
+  border-color: #06b6d4;
+  box-shadow: 0 0 12px rgba(6,182,212,0.4);
+  transform: scale(1.03);
+}
+
+/* ================= BUTTON ================= */
+.btn {
+  padding: 8px 16px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.35s;
+  display: block;
+  width: 100%;
+  margin-bottom: 6px;
+}
+
+/* ACCEPT BUTTON */
+.acceptBtn {
+  background: linear-gradient(135deg,#22c55e,#06b6d4);
+  color: #021617;
+  box-shadow: 0 5px 20px rgba(34,197,94,0.4);
+}
+
+.acceptBtn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(34,197,94,0.7);
+}
+
+/* REJECT BUTTON */
+.rejectBtn {
+  background: linear-gradient(135deg,#ef4444,#f97316);
+  color: white;
+  box-shadow: 0 5px 20px rgba(239,68,68,0.4);
+}
+
+.rejectBtn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(239,68,68,0.7);
+}
+
+/* DISABLED */
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+/* ================= DOCUMENT LINK ================= */
+.docLink {
+  color: #38bdf8;
+  font-weight: 600;
+  text-decoration: none;
+  position: relative;
+}
+
+.docLink::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -3px;
+  background: #38bdf8;
+  transition: 0.3s;
+}
+
+.docLink:hover::after {
+  width: 100%;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ================= COMPLETE BUTTON ================= */
+
+.completeBtn {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  margin-top: 5px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(34, 197, 94, 0.3);
+}
+
+/* Hover Effect */
+.completeBtn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  box-shadow: 0 6px 14px rgba(34, 197, 94, 0.5);
+}
+
+/* Click Effect */
+.completeBtn:active {
+  transform: scale(0.96);
+}
+
+/* Disabled */
+.completeBtn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  box-shadow: none;
+}

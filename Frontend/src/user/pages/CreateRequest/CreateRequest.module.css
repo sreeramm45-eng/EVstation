@@ -1,0 +1,345 @@
+/* ================================
+   PAGE
+================================ */
+.page {
+  position: relative;
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(180deg, #0a0f1f, #070c18);
+  color: #eaf0ff;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    rgba(255, 255, 255, 0.015),
+    rgba(255, 255, 255, 0.015)
+  );
+}
+
+/* ================================
+   LAYOUT
+================================ */
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 1280px;
+  margin: 60px auto 0;
+  min-height: calc(100vh - 80px);
+
+  display: grid;
+  grid-template-columns: 0.95fr 1.1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+@media (max-width: 980px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+/* ================================
+   LEFT PANEL
+================================ */
+.leftPanel {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 22px;
+  padding: 10px 6px;
+}
+
+.topTag {
+  display: inline-block;
+  width: fit-content;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(124, 92, 255, 0.14);
+  border: 1px solid rgba(124, 92, 255, 0.24);
+  color: #e9e2ff;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.title {
+  margin: 0;
+  font-size: 54px;
+  line-height: 1.08;
+  font-weight: 900;
+  letter-spacing: -1px;
+  color: #ffffff;
+}
+
+.subTitle {
+  margin: 0;
+  max-width: 560px;
+  color: rgba(234, 240, 255, 0.72);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.previewCard {
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 26px;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.09),
+    rgba(255, 255, 255, 0.04)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.previewImg {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  display: block;
+}
+
+.previewContent {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.previewTitle {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.4px;
+  color: #ffffff;
+}
+
+.previewText {
+  margin: 0;
+  color: rgba(234, 240, 255, 0.75);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.previewChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.chip {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 800;
+  background: rgba(35, 213, 171, 0.12);
+  border: 1px solid rgba(35, 213, 171, 0.24);
+  color: #bff9ec;
+}
+
+/* ================================
+   FORM CARD
+================================ */
+.formCard {
+  padding: 38px;
+  border-radius: 26px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.03)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+}
+
+.formTitle {
+  margin: 0 0 24px;
+  font-size: 30px;
+  font-weight: 900;
+  color: #ffffff;
+}
+
+/* ================================
+   FORM
+================================ */
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 640px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.group {
+  width: 580px;
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 800;
+  color: rgba(234, 240, 255, 0.82);
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.25);
+  color: #ffffff;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: rgba(234, 240, 255, 0.42);
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: rgba(124, 92, 255, 0.82);
+  box-shadow: 0 0 0 3px rgba(124, 92, 255, 0.18);
+}
+
+.textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+/* ================================
+   ACTIONS
+================================ */
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  flex: 1;
+  border: none;
+  padding: 14px 16px;
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.primaryBtn {
+  background: linear-gradient(135deg, #7c5cff, #23d5ab);
+  color: #051018;
+  box-shadow: 0 12px 30px rgba(124, 92, 255, 0.28);
+}
+
+.secondaryBtn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #eaf0ff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.primaryBtn:hover,
+.secondaryBtn:hover {
+  transform: translateY(-2px);
+}
+
+.primaryBtn:active,
+.secondaryBtn:active {
+  transform: translateY(0);
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 1100px) {
+  .title {
+    font-size: 46px;
+  }
+
+  .previewTitle {
+    font-size: 30px;
+  }
+
+  .formCard {
+    padding: 30px;
+  }
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 18px;
+  }
+
+  .container {
+    margin-top: 24px;
+  }
+
+  .leftPanel {
+    gap: 16px;
+  }
+
+  .title {
+    font-size: 34px;
+  }
+
+  .previewImg {
+    height: 220px;
+  }
+
+  .previewContent {
+    padding: 18px;
+  }
+
+  .previewTitle {
+    font-size: 24px;
+  }
+
+  .previewText {
+    font-size: 14px;
+  }
+
+  .chip {
+    font-size: 13px;
+    padding: 7px 12px;
+  }
+
+  .formCard {
+    padding: 22px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}

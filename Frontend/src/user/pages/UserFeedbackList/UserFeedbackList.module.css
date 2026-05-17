@@ -1,0 +1,206 @@
+/* ================= PAGE ================= */
+
+.page{
+  min-height:100vh;
+  padding-top:90px;
+  padding-bottom:60px;
+  position:relative;
+
+  background:
+  radial-gradient(circle at top left,rgba(66,215,255,0.10),transparent 25%),
+  radial-gradient(circle at top right,rgba(66,215,255,0.10),transparent 30%),
+  linear-gradient(135deg,#06131a 0%,#0a1f2b 45%,#041017 100%);
+
+  color:#f4fbff;
+  overflow:hidden;
+}
+
+/* ================= BACKGROUND BLOBS ================= */
+
+.bgBlurOne{
+  position:absolute;
+  width:320px;
+  height:320px;
+  top:-80px;
+  left:-80px;
+
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(44,255,183,0.25),transparent 70%);
+  filter:blur(60px);
+}
+
+.bgBlurTwo{
+  position:absolute;
+  width:300px;
+  height:300px;
+  bottom:-100px;
+  right:-80px;
+
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(66,215,255,0.25),transparent 70%);
+  filter:blur(60px);
+}
+
+/* ================= CONTAINER ================= */
+
+.container{
+  width:min(1200px,92%);
+  margin:auto;
+  position:relative;
+  z-index:1;
+}
+
+/* ================= HEADER ================= */
+
+.headerBox{
+  margin-bottom:30px;
+}
+
+.subtitle{
+  font-size:13px;
+  font-weight:800;
+  color:#7fdfff;
+  letter-spacing:1px;
+  margin-bottom:6px;
+}
+
+.title{
+  font-size:32px;
+  font-weight:900;
+  margin:0;
+}
+
+.description{
+  font-size:14px;
+  opacity:0.8;
+  margin-top:6px;
+}
+
+/* ================= EMPTY CARD ================= */
+
+.emptyCard{
+  text-align:center;
+  padding:50px 30px;
+
+  border-radius:22px;
+
+  background:linear-gradient(
+  145deg,
+  rgba(255,255,255,0.10),
+  rgba(255,255,255,0.05)
+  );
+
+  border:1px solid rgba(255,255,255,0.14);
+  backdrop-filter:blur(14px);
+}
+
+/* ================= GRID ================= */
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:22px;
+}
+
+/* ================= CARD ================= */
+
+.card{
+  border-radius:20px;
+  padding:22px;
+
+  background:linear-gradient(
+  145deg,
+  rgba(255,255,255,0.10),
+  rgba(255,255,255,0.05)
+  );
+
+  border:1px solid rgba(255,255,255,0.14);
+  backdrop-filter:blur(14px);
+
+  box-shadow:
+  0 20px 40px rgba(0,0,0,0.35),
+  inset 0 1px 0 rgba(255,255,255,0.05);
+
+  transition:0.25s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+/* ================= CARD TOP ================= */
+
+.cardTop{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  margin-bottom:10px;
+}
+
+.userName{
+  font-size:12px;
+  opacity:0.7;
+}
+
+.cardTitle{
+  margin:0;
+  font-size:20px;
+  font-weight:900;
+}
+
+/* ================= BADGE ================= */
+
+.badge{
+  padding:6px 10px;
+  border-radius:12px;
+  font-size:12px;
+  font-weight:800;
+
+  background:linear-gradient(
+  135deg,
+  #2cffb7,
+  #42d7ff
+  );
+
+  color:#031015;
+}
+
+/* ================= CONTENT ================= */
+
+.content{
+  font-size:14px;
+  line-height:1.6;
+  margin-top:8px;
+  opacity:0.9;
+}
+
+/* ================= FOOTER ================= */
+
+.cardFooter{
+  margin-top:18px;
+  display:flex;
+  justify-content:space-between;
+  font-size:12px;
+}
+
+.dateLabel{
+  opacity:0.6;
+}
+
+.date{
+  font-weight:700;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+.title{
+font-size:26px;
+}
+
+.grid{
+grid-template-columns:1fr;
+}
+
+}

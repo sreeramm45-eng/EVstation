@@ -1,0 +1,184 @@
+/* ================= PAGE ================= */
+
+.page {
+  min-height: 100vh;
+  padding-top: 90px;
+  padding-bottom: 60px;
+
+  background:
+    radial-gradient(circle at top left, rgba(66,215,255,0.12), transparent 25%),
+    radial-gradient(circle at top right, rgba(66,215,255,0.10), transparent 28%),
+    radial-gradient(circle at bottom center, rgba(66,215,255,0.10), transparent 20%),
+    linear-gradient(135deg,#06131a 0%,#0a1f2b 45%,#041017 100%);
+
+  color:#f4fbff;
+}
+
+/* ================= CARD ================= */
+
+.card{
+  width:min(780px,95%);
+  margin:auto;
+  margin-top:20px;
+
+  padding:28px;
+  border-radius:22px;
+
+  background:linear-gradient(
+    145deg,
+    rgba(255,255,255,0.10),
+    rgba(255,255,255,0.05)
+  );
+
+  border:1px solid rgba(255,255,255,0.14);
+  backdrop-filter:blur(16px);
+
+  box-shadow:
+    0 18px 40px rgba(0,0,0,0.35),
+    inset 0 1px 0 rgba(255,255,255,0.06);
+}
+
+/* ================= HEADER ================= */
+
+.profileHeader{
+  margin-bottom:22px;
+}
+
+.profileHeader h2{
+  margin:0;
+  font-size:26px;
+  font-weight:900;
+  color:white;
+}
+
+/* ================= GRID ================= */
+
+.detailsGrid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:18px;
+}
+
+/* ================= FIELD ================= */
+
+.detailCardFull{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+.label{
+  font-size:13px;
+  font-weight:800;
+  color:#b9dce8;
+}
+
+/* ================= INPUT ================= */
+
+input,
+textarea{
+  border-radius:14px;
+  padding:12px 14px;
+  width:95%;
+  border:1px solid rgba(255,255,255,0.14);
+  background:rgba(255,255,255,0.07);
+
+  color:#f4fcff;
+  font-size:14px;
+
+  outline:none;
+  transition:0.25s;
+}
+
+textarea{
+  resize:vertical;
+  min-height:120px;
+}
+
+/* hover */
+
+input:hover,
+textarea:hover{
+  border-color:rgba(66,215,255,0.35);
+  box-shadow:0 0 0 3px rgba(66,215,255,0.10);
+}
+
+/* focus */
+
+input:focus,
+textarea:focus{
+  border-color:rgba(44,255,183,0.55);
+  box-shadow:0 0 0 4px rgba(44,255,183,0.15);
+}
+
+/* ================= BUTTONS ================= */
+
+.actions{
+  display:flex;
+  gap:14px;
+  margin-top:24px;
+}
+
+/* submit */
+
+.primaryBtn{
+  flex:1;
+
+  padding:12px 18px;
+  border-radius:14px;
+
+  border:none;
+  cursor:pointer;
+  font-weight:900;
+
+  color:#031015;
+
+  background:linear-gradient(
+    135deg,
+    #2cffb7,
+    #42d7ff
+  );
+
+  box-shadow:
+    0 10px 24px rgba(44,255,183,0.25),
+    0 8px 18px rgba(66,215,255,0.14);
+
+  transition:0.25s;
+}
+
+.primaryBtn:hover{
+  transform:translateY(-2px);
+}
+
+/* cancel */
+
+.secondaryBtn{
+  flex:1;
+
+  padding:12px 18px;
+  border-radius:14px;
+
+  cursor:pointer;
+  font-weight:800;
+
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.16);
+  color:#ecfbff;
+
+  transition:0.25s;
+}
+
+.secondaryBtn:hover{
+  transform:translateY(-2px);
+  background:rgba(255,255,255,0.13);
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width:768px){
+
+  .actions{
+    flex-direction:column;
+  }
+
+}

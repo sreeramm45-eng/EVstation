@@ -1,0 +1,143 @@
+/* ===== PAGE ===== */
+.page {
+  min-height: 100vh;
+  padding: 110px 20px 50px;
+  background: linear-gradient(135deg, #0b1220, #111827);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+/* ===== CARD ===== */
+.card {
+  width: 100%;
+  max-width: 520px;
+  padding: 45px 40px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.5s ease;
+}
+
+/* ===== HEADER ===== */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.backBtn {
+  padding: 6px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.backBtn:hover {
+  border-color: #22c55e;
+  background: rgba(34, 197, 94, 0.15);
+}
+
+/* ===== FORM STACK ===== */
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* ===== FIELD ===== */
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  font-size: 13px;
+  margin-bottom: 8px;
+  opacity: 0.8;
+  letter-spacing: 0.3px;
+}
+
+/* ===== INPUT & TEXTAREA ===== */
+.field input,
+.field textarea {
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.07);
+  color: white;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.field textarea {
+  resize: none;
+}
+
+/* Hover Effect */
+.field input:hover,
+.field textarea:hover {
+  border-color: rgba(34, 197, 94, 0.5);
+}
+
+/* Focus Glow Effect */
+.field input:focus,
+.field textarea:focus {
+  border-color: #22c55e;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Placeholder */
+.field input::placeholder,
+.field textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  margin-top: 35px;
+  padding: 15px;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 15px;
+  background: linear-gradient(135deg, #22c55e, #06b6d4);
+  color: #071018;
+  transition: 0.3s ease;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(34, 197, 94, 0.3);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.08);
+  box-shadow: 0 15px 35px rgba(34, 197, 94, 0.4);
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

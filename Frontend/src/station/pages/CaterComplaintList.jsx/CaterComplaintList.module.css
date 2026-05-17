@@ -1,0 +1,193 @@
+/* ===== PAGE ===== */
+.page {
+  min-height: 100vh;
+  padding: 110px 25px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #e9f3f2;
+  font-family: "Poppins", sans-serif;
+
+  background:
+    radial-gradient(circle at top left, rgba(72, 190, 170, 0.16) 0%, transparent 28%),
+    radial-gradient(circle at top right, rgba(98, 210, 190, 0.10) 0%, transparent 24%),
+    radial-gradient(circle at bottom center, rgba(20, 70, 72, 0.45) 0%, transparent 38%),
+    linear-gradient(135deg, #162a2b 0%, #1b3031 30%, #213a3a 65%, #1c3131 100%);
+}
+
+/* ===== HEADING ===== */
+.heading {
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  background: linear-gradient(90deg, #3ea596, #57e0c7, #9ffcf0);
+  -webkit-background-clip: text;
+  color: transparent;
+  letter-spacing: 1px;
+}
+
+/* ===== GLASS CONTAINER ===== */
+.container {
+  width: 100%;
+  max-width: 1400px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 22px;
+  padding: 30px;
+  border: 1px solid rgba(173, 236, 226, 0.12);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.30),
+    inset 0 0 20px rgba(255, 255, 255, 0.03);
+  overflow-x: auto;
+}
+
+/* ===== TABLE ===== */
+.container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* ===== HEADER ===== */
+.container thead {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.container th {
+  padding: 15px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: rgba(224, 242, 239, 0.72);
+  text-align: left;
+}
+
+/* ===== BODY ===== */
+.container td {
+  padding: 16px;
+  font-size: 14px;
+  vertical-align: middle;
+  color: rgba(233, 243, 242, 0.92);
+}
+
+.container tbody tr {
+  border-bottom: 1px solid rgba(173, 236, 226, 0.08);
+  transition: all 0.25s ease;
+}
+
+.container tbody tr:hover {
+  background: rgba(87, 224, 199, 0.06);
+  transform: scale(1.01);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* ===== PROFILE ===== */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.userImg {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid transparent;
+  background:
+    linear-gradient(#162a2b, #162a2b) padding-box,
+    linear-gradient(135deg, #3ea596, #57e0c7) border-box;
+  transition: transform 0.3s ease;
+}
+
+.userImg:hover {
+  transform: scale(1.08);
+}
+
+/* ===== BOLD TITLE ===== */
+.bold {
+  font-weight: 700;
+  color: #57e0c7;
+}
+
+/* ===== STATUS BADGES ===== */
+.statusPending,
+.statusReplied {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: inline-block;
+}
+
+.statusPending {
+  background: rgba(255, 205, 107, 0.14);
+  color: #ffe7b0;
+  border-color: rgba(255, 205, 107, 0.35);
+}
+
+.statusReplied {
+  background: rgba(87, 224, 199, 0.14);
+  color: #bff7ed;
+  border-color: rgba(87, 224, 199, 0.35);
+}
+
+/* ===== EMPTY STATE ===== */
+.empty {
+  text-align: center;
+  padding: 30px;
+  font-size: 15px;
+  color: rgba(224, 242, 239, 0.68);
+}
+
+/* ===== REPLY BUTTON LINK ===== */
+.replyBtn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid rgba(87, 224, 199, 0.28);
+  background: rgba(87, 224, 199, 0.12);
+  color: #bff7ed;
+  transition: 0.25s ease;
+}
+
+.replyBtn:hover {
+  background: rgba(87, 224, 199, 0.22);
+  transform: translateY(-1px);
+}
+
+/* click effect */
+.replyBtn:active {
+  transform: scale(0.95);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .page {
+    padding: 90px 14px 40px;
+  }
+
+  .heading {
+    font-size: 26px;
+    text-align: center;
+  }
+
+  .container {
+    padding: 18px;
+    border-radius: 18px;
+  }
+
+  .container th,
+  .container td {
+    padding: 12px 10px;
+    font-size: 13px;
+  }
+
+  .userImg {
+    width: 42px;
+    height: 42px;
+  }
+}

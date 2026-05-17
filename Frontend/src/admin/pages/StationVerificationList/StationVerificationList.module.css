@@ -1,0 +1,203 @@
+/* Main content area */
+.container {
+  margin-left: 220px; /* space for sidebar */
+  margin-top: 80px; /* space for navbar */
+  padding: 30px;
+  background-color: #f5f7fb;
+  min-height: 100vh;
+}
+
+/* Page title */
+.title {
+  font-size: 55px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+  display: flex;
+  justify-content: center;
+}
+
+/* Table styling */
+.table {
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Table cell */
+.table td {
+  border: none;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-collapse: collapse;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 300px;
+  height: 50px;
+  font-size: 14px;
+}
+
+/* Input field */
+.input {
+  width: 270px;
+  padding: 15px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.input:focus {
+  border-color: #1976d2;
+}
+
+/* Button */
+.button {
+  padding: 10px 18px;
+  font-size: 14px;
+  background-color: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.button:hover {
+  background-color: #125aa0;
+}
+
+/* --- District List title --- */
+.listTitle {
+  margin-top: 30px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #222;
+  display: flex;
+  justify-content: center;
+}
+
+/* Wrap the table in a card */
+.listWrapper {
+  margin-top: 12px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  border: 1px solid #eef0f4;
+  overflow: hidden;
+}
+
+/* Make table responsive on small screens */
+.tableResponsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Table styling */
+.listTable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 520px; /* helps keep columns readable */
+}
+
+/* Header */
+.listTable th {
+  padding: 14px 16px;
+  text-align:center;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  background: #f6f8fc;
+  color: #4b5563;
+  border-bottom: 1px solid #e9edf3;
+  display: table-cell;
+}
+
+/* Cells */
+.listTable td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f0f2f6;
+  font-size: 17px;
+  font-weight: 500;
+  color: #111827;
+  text-align: center;
+}
+
+
+/* Alternate row color */
+.listTable tbody tr:nth-child(even) {
+  background: #fbfcfe;
+}
+
+.listTable tr:hover {
+  background-color: #f3f7ff;
+}
+
+/* Action cell alignment */
+.actionCell {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Buttons: modern look */
+.editBtn,
+.deleteBtn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition:
+    transform 0.12s ease,
+    opacity 0.2s ease;
+}
+
+.editBtn {
+  background-color: #22c55e;
+  color: white;
+}
+
+.deleteBtn {
+  background-color: #ef4444;
+  color: white;
+}
+
+.editBtn:hover,
+.deleteBtn:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+
+.pending {
+  background-color: #facc15;
+  color: black;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.approved {
+  background-color: #22c55e;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.rejected {
+  background-color: #ef4444;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}

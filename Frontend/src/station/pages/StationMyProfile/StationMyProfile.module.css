@@ -1,0 +1,326 @@
+/* EVStationMyProfile.module.css */
+
+/* =========================
+   PAGE WRAP
+========================= */
+.page {
+  min-height: 100vh;
+  padding: 22px 18px 60px;
+  color: #eaf8ff;
+  background:
+    radial-gradient(circle at top left, rgba(0, 224, 255, 0.14) 0%, transparent 28%),
+    radial-gradient(circle at top right, rgba(0, 153, 255, 0.10) 0%, transparent 24%),
+    radial-gradient(circle at bottom center, rgba(8, 34, 56, 0.55) 0%, transparent 38%),
+    linear-gradient(135deg, #071520 0%, #0b2233 30%, #12314a 65%, #0c2438 100%);
+}
+
+/* =========================
+   MAIN CARD
+========================= */
+.card {
+  max-width: 980px;
+  margin: 100px auto 0;
+  padding: 18px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(128, 224, 255, 0.12);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow:
+    0 18px 48px rgba(0, 0, 0, 0.30),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.03);
+  overflow: hidden;
+  position: relative;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(
+    120deg,
+    rgba(0, 224, 255, 0.14),
+    rgba(0, 153, 255, 0.10),
+    rgba(255, 255, 255, 0.03)
+  );
+  filter: blur(28px);
+  opacity: 0.8;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 16px 18px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(128, 224, 255, 0.10);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.avatar {
+  width: 82px;
+  height: 82px;
+  border-radius: 22px;
+  object-fit: cover;
+  border: 1px solid rgba(128, 224, 255, 0.20);
+  box-shadow:
+    0 14px 26px rgba(0, 0, 0, 0.24),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+}
+
+.headerInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.headerInfo h2 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+  letter-spacing: 0.2px;
+  font-weight: 800;
+  color: #f4fbff;
+  text-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+.badgeApproved,
+.badgePending {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  color: #ebfaff;
+}
+
+.badgeApproved {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 224, 255, 0.18),
+    rgba(0, 224, 255, 0.08)
+  );
+  border-color: rgba(0, 224, 255, 0.28);
+  color: #bff7ff;
+}
+
+.badgePending {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 205, 107, 0.16),
+    rgba(255, 205, 107, 0.07)
+  );
+  border-color: rgba(255, 205, 107, 0.28);
+  color: #ffe7b0;
+}
+
+/* =========================
+   GRID DETAILS
+========================= */
+.grid {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 14px;
+}
+
+/* detail cards */
+.detailCard,
+.detailCardFull {
+  border-radius: 18px;
+  padding: 14px 14px 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(128, 224, 255, 0.10);
+  box-shadow:
+    0 12px 24px rgba(0, 0, 0, 0.16),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+  transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+}
+
+.detailCard:hover,
+.detailCardFull:hover {
+  transform: translateY(-3px);
+  border-color: rgba(0, 224, 255, 0.22);
+  background: rgba(255, 255, 255, 0.07);
+  box-shadow:
+    0 16px 28px rgba(0, 0, 0, 0.20),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+
+/* default size: 6/12 per card */
+.detailCard {
+  grid-column: span 6;
+}
+
+/* full-width for address */
+.detailCardFull {
+  grid-column: span 12;
+}
+
+.label {
+  margin: 0 0 6px;
+  font-size: 12px;
+  color: rgba(214, 241, 255, 0.68);
+  letter-spacing: 0.35px;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+.detailCard p:last-child,
+.detailCardFull p:last-child {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(234, 248, 255, 0.96);
+  word-break: break-word;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+.actions {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  padding: 6px 2px 2px;
+}
+
+.editBtn,
+.secondaryBtn {
+  appearance: none;
+  cursor: pointer;
+  border-radius: 14px;
+  padding: 11px 14px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+  min-width: 160px;
+}
+
+/* primary button */
+.editBtn {
+  border: 1px solid rgba(0, 224, 255, 0.18);
+  background: linear-gradient(135deg, #00d9ff, #007cf0);
+  color: #04131d;
+  box-shadow: 0 12px 28px rgba(0, 124, 240, 0.28);
+}
+
+/* secondary button */
+.secondaryBtn {
+  border: 1px solid rgba(128, 224, 255, 0.12);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(234, 248, 255, 0.95);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
+.editBtn:hover,
+.secondaryBtn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.editBtn:active,
+.secondaryBtn:active {
+  transform: translateY(0px);
+}
+
+.editBtn:focus-visible,
+.secondaryBtn:focus-visible {
+  outline: 2px solid rgba(0, 224, 255, 0.40);
+  outline-offset: 3px;
+}
+
+/* =========================
+   LOADING STATE
+========================= */
+.page > div {
+  color: rgba(234, 248, 255, 0.92);
+  font-weight: 700;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 840px) {
+  .card {
+    padding: 14px;
+  }
+
+  .header {
+    padding: 14px;
+  }
+
+  .detailCard {
+    grid-column: span 12;
+  }
+
+  .actions {
+    justify-content: stretch;
+  }
+
+  .editBtn,
+  .secondaryBtn {
+    min-width: 100%;
+  }
+}
+
+@media (max-width: 560px) {
+  .page {
+    padding: 18px 12px 40px;
+  }
+
+  .card {
+    margin-top: 90px;
+    border-radius: 20px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .avatar {
+    width: 74px;
+    height: 74px;
+    border-radius: 18px;
+  }
+
+  .headerInfo h2 {
+    font-size: 20px;
+    white-space: normal;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .detailCard,
+  .detailCardFull,
+  .editBtn,
+  .secondaryBtn {
+    transition: none;
+  }
+}

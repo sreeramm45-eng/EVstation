@@ -1,0 +1,239 @@
+.page {
+  min-height: 100vh;
+  padding-top: 92px;
+  padding-bottom: 60px;
+  background: linear-gradient(180deg, #0a0f1f, #070c18);
+  color: #e9ecff;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 22px 10px;
+}
+
+.heroCard {
+  border-radius: 22px;
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.kicker {
+  font-size: 12px;
+  opacity: 0.75;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin: 0 0 6px;
+}
+
+.title {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.wrapper {
+  max-width: 900px;
+  margin: 20px auto 0;
+  padding: 0 22px;
+}
+
+.ratingCard {
+  border-radius: 24px;
+  padding: 34px 28px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28);
+  text-align: center;
+}
+
+.caterProfile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  margin-bottom: 22px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  text-align: left;
+}
+
+.caterPhoto {
+  width: 70px;
+  height: 70px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.caterInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.caterName {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: white;
+}
+
+.caterLabel {
+  margin: 4px 0 0;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.avgRating {
+  margin-top: 10px;
+  margin-bottom: 18px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffb400;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.starRow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.star {
+  font-size: 52px;
+  cursor: pointer;
+  color: #5b6478;
+  transition: transform 0.2s ease, color 0.2s ease, text-shadow 0.2s ease;
+  user-select: none;
+}
+
+.star:hover {
+  transform: translateY(-4px) scale(1.05);
+}
+
+.activeStar {
+  color: #ffb400;
+  text-shadow: 0 0 14px rgba(255, 180, 0, 0.45);
+}
+
+.ratingText {
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.ratingHint {
+  margin-top: 8px;
+  font-size: 13px;
+  color: rgba(233, 236, 255, 0.72);
+}
+
+.buttonWrap {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.submitBtn {
+  border: none;
+  cursor: pointer;
+  padding: 13px 28px;
+  border-radius: 16px;
+  font-weight: 800;
+  font-size: 15px;
+  color: #071018;
+  background: linear-gradient(135deg, #22c55e, #06b6d4);
+  transition: 0.2s ease;
+  min-width: 170px;
+}
+
+.submitBtn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+
+.submitBtn:active {
+  transform: scale(0.97);
+}
+
+.cancelBtn {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  cursor: pointer;
+  padding: 13px 28px;
+  border-radius: 16px;
+  color: white;
+  background: rgba(255, 255, 255, 0.07);
+  font-weight: 700;
+  font-size: 15px;
+  transition: 0.2s ease;
+  min-width: 170px;
+}
+
+.cancelBtn:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+.selectedBox {
+  margin: 20px auto 0;
+  width: fit-content;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(255, 180, 0, 0.12);
+  border: 1px solid rgba(255, 180, 0, 0.2);
+  color: #ffd166;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 28px;
+  }
+
+  .ratingCard {
+    padding: 26px 18px;
+  }
+
+  .caterProfile {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .caterInfo {
+    align-items: center;
+  }
+
+  .star {
+    font-size: 42px;
+  }
+
+  .buttonWrap {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .submitBtn,
+  .cancelBtn {
+    width: 100%;
+    max-width: 280px;
+  }
+}

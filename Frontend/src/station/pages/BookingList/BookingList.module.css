@@ -1,0 +1,262 @@
+/* =========================
+   PAGE BACKGROUND
+========================= */
+.page {
+  min-height: 100vh;
+  padding: 40px 10px 70px 240px;
+  color: #eaf8ff;
+  background:
+    radial-gradient(circle at top left, rgba(0, 224, 255, 0.16) 0%, transparent 28%),
+    radial-gradient(circle at top right, rgba(0, 153, 255, 0.10) 0%, transparent 24%),
+    radial-gradient(circle at bottom center, rgba(8, 34, 56, 0.45) 0%, transparent 38%),
+    linear-gradient(135deg, #071520 0%, #0b2233 30%, #12314a 65%, #0c2438 100%);
+}
+
+/* =========================
+   CARD
+========================= */
+.card {
+  width: 1100px;
+  margin: 150px 50px 20px 10px;
+  padding: 40px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(128, 224, 255, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    0 18px 48px rgba(0, 0, 0, 0.30),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.03);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(
+    120deg,
+    rgba(0, 224, 255, 0.14),
+    rgba(0, 153, 255, 0.10),
+    rgba(255, 255, 255, 0.03)
+  );
+  filter: blur(28px);
+  opacity: 0.78;
+  pointer-events: none;
+}
+
+.card > * {
+  position: relative;
+}
+
+/* =========================
+   TOP HEADER
+========================= */
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 25px;
+  padding: 18px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(128, 224, 255, 0.10);
+}
+
+.tag {
+  margin: 0 0 6px;
+  color: #8feaff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+  color: #f4fbff;
+}
+
+/* =========================
+   TABLE WRAPPER
+========================= */
+.tableWrap {
+  border-radius: 20px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(128, 224, 255, 0.10);
+}
+
+.tableResponsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* =========================
+   TABLE
+========================= */
+.listTable {
+  width: 100%;
+  min-width: 1100px;
+  border-collapse: collapse;
+}
+
+.listTable th {
+  padding: 16px 14px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #bfefff;
+  background: rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(128, 224, 255, 0.10);
+}
+
+.listTable td {
+  padding: 14px 12px;
+  text-align: center;
+  font-size: 14px;
+  color: #eaf8ff;
+  border-bottom: 1px solid rgba(128, 224, 255, 0.08);
+}
+
+.listTable tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.listTable tbody tr:hover {
+  background: rgba(0, 224, 255, 0.05);
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+.pending {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(255, 196, 0, 0.15);
+  border: 1px solid rgba(255, 196, 0, 0.4);
+  color: #ffeaa7;
+}
+
+.accepted {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(0, 200, 255, 0.18);
+  border: 1px solid rgba(0, 200, 255, 0.35);
+  color: #9ee9ff;
+}
+
+.charging {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(0, 140, 255, 0.18);
+  border: 1px solid rgba(0, 140, 255, 0.35);
+  color: #a4d9ff;
+}
+
+.completed {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(34, 197, 94, 0.20);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  color: #caffdc;
+}
+
+.cancelled {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(255, 70, 70, 0.18);
+  border: 1px solid rgba(255, 70, 70, 0.35);
+  color: #ffc2c2;
+}
+
+.paid {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: rgba(34, 197, 94, 0.20);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  color: #caffdc;
+}
+
+/* =========================
+   EMPTY ROW
+========================= */
+.emptyRow {
+  padding: 30px !important;
+  text-align: center;
+  color: rgba(234, 248, 255, 0.75);
+  font-weight: 700;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 1100px) {
+  .page {
+    padding-left: 20px;
+  }
+}
+
+@media (max-width: 800px) {
+  .card {
+    margin: 80px auto;
+    padding: 20px;
+  }
+
+  .top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+}
+
+
+/* =========================
+   BACK BUTTON
+========================= */
+.backBtn {
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #c7f3ff;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(0, 224, 255, 0.35);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  backdrop-filter: blur(6px);
+}
+
+.backBtn:hover {
+  background: rgba(0, 224, 255, 0.15);
+  border-color: rgba(0, 224, 255, 0.6);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 224, 255, 0.25);
+}
+
+.backBtn:active {
+  transform: translateY(0px);
+  box-shadow: none;
+}

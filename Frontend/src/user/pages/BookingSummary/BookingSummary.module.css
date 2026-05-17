@@ -1,0 +1,365 @@
+.page {
+  min-height: 100vh;
+  padding-top: 100px;
+  padding-bottom: 40px;
+  background:
+    radial-gradient(circle at top left, rgba(44, 255, 183, 0.15), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(66, 215, 255, 0.12), transparent 30%),
+    linear-gradient(135deg, #05141b, #071f29, #031018);
+  position: relative;
+  overflow: hidden;
+}
+
+.page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 22px 22px;
+  opacity: 0.14;
+  pointer-events: none;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.card {
+  width: 560px;
+  max-width: 100%;
+  padding: 30px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  top: -90px;
+  right: -70px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(44, 255, 183, 0.18), transparent 70%);
+  filter: blur(16px);
+  pointer-events: none;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  bottom: -80px;
+  left: -50px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(66, 215, 255, 0.14), transparent 70%);
+  filter: blur(16px);
+  pointer-events: none;
+}
+
+.card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* loading */
+.loadingWrap {
+  display: flex;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.loadingCard {
+  width: 560px;
+  max-width: 100%;
+  padding: 28px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(16px);
+  color: #e8fbff;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* header */
+.invoiceHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.brandBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kicker {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #8ff7de;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 950;
+  color: #ffffff;
+  margin: 0;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 13px;
+  color: #c8eaf2;
+  line-height: 1.6;
+}
+
+.invoiceMeta {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.metaItem {
+  font-size: 13px;
+  color: #d7faff;
+}
+
+.metaLabel {
+  opacity: 0.7;
+  margin-right: 6px;
+}
+
+/* badge */
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(44, 255, 183, 0.12);
+  border: 1px solid rgba(44, 255, 183, 0.2);
+  color: #8ff7de;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2cffb7;
+  box-shadow: 0 0 0 4px rgba(44, 255, 183, 0.12);
+}
+
+/* sections */
+.section {
+  margin-bottom: 22px;
+}
+
+.sectionTitle {
+  font-size: 14px;
+  font-weight: 800;
+  color: #eafcff;
+  margin: 0 0 12px;
+  letter-spacing: 0.3px;
+}
+
+/* details */
+.infoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.infoCard {
+  padding: 14px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.infoLabel {
+  font-size: 12px;
+  color: #9fd7e4;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.infoValue {
+  font-size: 14px;
+  color: #ffffff;
+  font-weight: 800;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+/* table */
+.summaryBox {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 0.8fr;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 14px;
+  color: #d9f8ff;
+}
+
+.headRow {
+  background: rgba(66, 215, 255, 0.10);
+  border: 1px solid rgba(66, 215, 255, 0.14);
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.cellRight {
+  text-align: right;
+}
+
+.cellCenter {
+  text-align: center;
+}
+
+/* total */
+.totalBox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px;
+  border-radius: 16px;
+  background: linear-gradient(
+    135deg,
+    rgba(44, 255, 183, 0.12),
+    rgba(66, 215, 255, 0.10)
+  );
+  border: 1px solid rgba(44, 255, 183, 0.14);
+  font-weight: 800;
+  font-size: 16px;
+  color: #ffffff;
+  margin-top: 18px;
+}
+
+.totalLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.totalSub {
+  font-size: 12px;
+  color: #c7edf4;
+  font-weight: 600;
+}
+
+.amount {
+  font-size: 24px;
+  font-weight: 950;
+  color: #2cffb7;
+  text-shadow: 0 0 12px rgba(44, 255, 183, 0.16);
+}
+
+/* note */
+.noteBox {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 4px solid #42d7ff;
+  color: #d7faff;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* button */
+.payBtn {
+  width: 100%;
+  margin-top: 22px;
+  padding: 15px;
+  border: none;
+  border-radius: 16px;
+  font-size: 16px;
+  font-weight: 900;
+  cursor: pointer;
+  color: #021015;
+  background: linear-gradient(135deg, #2cffb7, #42d7ff);
+  transition: 0.25s ease;
+  box-shadow:
+    0 10px 22px rgba(44, 255, 183, 0.20),
+    0 8px 18px rgba(66, 215, 255, 0.14);
+}
+
+.payBtn:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 14px 28px rgba(44, 255, 183, 0.30),
+    0 10px 20px rgba(66, 215, 255, 0.20);
+}
+
+.payBtn:active {
+  transform: scale(0.98);
+}
+
+/* responsive */
+@media (max-width: 700px) {
+  .card {
+    padding: 22px;
+  }
+
+  .invoiceHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .invoiceMeta {
+    text-align: left;
+  }
+
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .cellRight,
+  .cellCenter {
+    text-align: left;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .amount {
+    font-size: 20px;
+  }
+}

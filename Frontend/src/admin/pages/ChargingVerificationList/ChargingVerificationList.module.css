@@ -1,0 +1,152 @@
+.container {
+  margin-left: 220px;
+  margin-top: 80px;
+  padding: 30px;
+  background-color: #f5f7fb;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1f2937;
+  text-align: center;
+}
+
+.listWrapper {
+  margin-top: 12px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  border: 1px solid #eef0f4;
+  overflow: hidden;
+}
+
+.tableResponsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.listTable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1400px;
+}
+
+.listTable th {
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  background: #f6f8fc;
+  color: #4b5563;
+  border-bottom: 1px solid #e9edf3;
+}
+
+.listTable td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f0f2f6;
+  font-size: 15px;
+  font-weight: 500;
+  color: #111827;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.listTable tbody tr:nth-child(even) {
+  background: #fbfcfe;
+}
+
+.listTable tbody tr:hover {
+  background-color: #f3f7ff;
+}
+
+.stationImage {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #dbe2ea;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.actionCell {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.editBtn,
+.deleteBtn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: transform 0.12s ease, opacity 0.2s ease;
+}
+
+.editBtn {
+  background-color: #22c55e;
+  color: white;
+}
+
+.deleteBtn {
+  background-color: #ef4444;
+  color: white;
+}
+
+.editBtn:hover,
+.deleteBtn:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.pending,
+.approved,
+.rejected {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.pending {
+  background-color: #facc15;
+  color: black;
+}
+
+.approved {
+  background-color: #22c55e;
+  color: white;
+}
+
+.rejected {
+  background-color: #ef4444;
+  color: white;
+}
+
+.emptyRow {
+  padding: 30px;
+  text-align: center;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .container {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+}

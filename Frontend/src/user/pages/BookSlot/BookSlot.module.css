@@ -1,0 +1,250 @@
+/* PAGE BACKGROUND */
+
+.page {
+  min-height: 100vh;
+  padding-top: 100px;
+
+  background:
+    radial-gradient(circle at top left, rgba(44,255,183,0.15), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(66,215,255,0.12), transparent 30%),
+    linear-gradient(135deg,#05141b,#071f29,#031018);
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+
+/* CARD */
+
+.card {
+  width: 520px;
+  padding: 32px;
+  border-radius: 22px;
+
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.35),
+    inset 0 1px 0 rgba(255,255,255,0.06);
+
+  position: relative;
+  overflow: hidden;
+}
+
+
+/* CARD GLOW EFFECT */
+
+.card::before {
+  content:"";
+  position:absolute;
+  width:200px;
+  height:200px;
+  top:-70px;
+  right:-60px;
+  background: radial-gradient(circle, rgba(44,255,183,0.25), transparent 70%);
+  filter: blur(18px);
+}
+
+
+/* TITLE */
+
+.title {
+  font-size: 26px;
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 22px;
+}
+
+
+/* FORM */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+
+/* INPUT FIELD */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #b8e8f2;
+}
+
+
+/* INPUT */
+
+input {
+  padding: 12px 14px;
+  border-radius: 12px;
+
+  border: 1px solid rgba(255,255,255,0.14);
+
+  background: rgba(255,255,255,0.07);
+  backdrop-filter: blur(10px);
+
+  color: #ffffff;
+  font-size: 14px;
+
+  outline: none;
+  transition: 0.25s ease;
+}
+
+
+/* INPUT HOVER */
+
+input:hover {
+  border-color: rgba(66,215,255,0.4);
+}
+
+
+/* INPUT FOCUS */
+
+input:focus {
+  border-color: rgba(44,255,183,0.7);
+
+  box-shadow:
+    0 0 0 3px rgba(44,255,183,0.2),
+    0 6px 16px rgba(0,0,0,0.3);
+}
+
+
+/* SLOT GRID */
+
+.slotGrid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+  margin-top:20px;
+}
+
+
+/* AVAILABLE SLOT */
+
+.availableSlot{
+  padding:10px;
+  border-radius:12px;
+
+  text-align:center;
+
+  font-size:13px;
+  font-weight:700;
+
+  color:#021015;
+
+  background:linear-gradient(135deg,#2cffb7,#42d7ff);
+
+  cursor:pointer;
+
+  transition:0.25s;
+
+  white-space:nowrap;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:6px;
+}
+
+
+/* AVAILABLE HOVER */
+
+.availableSlot:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 16px rgba(0,0,0,0.3);
+}
+
+
+/* BOOKED SLOT */
+
+.bookedGridSlot{
+  padding:10px;
+  border-radius:12px;
+
+  text-align:center;
+
+  font-size:13px;
+  font-weight:700;
+
+  color:#fff;
+
+  background:#ff4c4c;
+
+  opacity:0.6;
+
+  cursor:not-allowed;
+
+  white-space:nowrap;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:6px;
+}
+
+
+/* SELECTED SLOT */
+
+.selectedSlot{
+  background:linear-gradient(135deg,#00ff88,#00c6ff);
+  color:#021015;
+  box-shadow:0 0 15px rgba(44,255,183,0.6);
+}
+
+
+/* BOOK BUTTON */
+
+.bookBtn {
+
+  margin-top:20px;
+
+  padding:13px;
+
+  border:none;
+  border-radius:14px;
+
+  font-size:15px;
+  font-weight:800;
+
+  cursor:pointer;
+
+  color:#021015;
+
+  background:linear-gradient(135deg,#2cffb7,#42d7ff);
+
+  box-shadow:
+    0 8px 20px rgba(44,255,183,0.25),
+    0 6px 16px rgba(66,215,255,0.2);
+
+  transition:0.25s ease;
+}
+
+
+/* BUTTON HOVER */
+
+.bookBtn:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 12px 26px rgba(44,255,183,0.35),
+    0 8px 20px rgba(66,215,255,0.28);
+}
+
+
+/* BUTTON CLICK */
+
+.bookBtn:active {
+  transform: scale(0.96);
+}

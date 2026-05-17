@@ -1,0 +1,301 @@
+.page {
+  min-height: 100vh;
+  padding-top: 100px;
+  padding-bottom: 40px;
+  background:
+    radial-gradient(circle at top left, rgba(44, 255, 183, 0.14), transparent 24%),
+    radial-gradient(circle at top right, rgba(66, 215, 255, 0.12), transparent 28%),
+    radial-gradient(circle at bottom center, rgba(255, 255, 255, 0.04), transparent 20%),
+    linear-gradient(135deg, #04131b 0%, #08202b 45%, #031018 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 22px 22px;
+  opacity: 0.14;
+  pointer-events: none;
+}
+
+.wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.paymentLayout {
+  display: flex;
+  justify-content: center;
+}
+
+.formCard {
+  width: 100%;
+  max-width: 760px;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.05)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(18px);
+  border-radius: 28px;
+  box-shadow:
+    0 20px 45px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  position: relative;
+  overflow: hidden;
+  padding: 32px;
+}
+
+.formCard::before {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  top: -90px;
+  right: -70px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(44, 255, 183, 0.16), transparent 70%);
+  filter: blur(18px);
+  pointer-events: none;
+}
+
+.formCard > * {
+  position: relative;
+  z-index: 1;
+}
+
+.kicker {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  color: #8ff7de;
+}
+
+.title {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 950;
+  color: #ffffff;
+}
+
+.subtitle {
+  margin-top: 10px;
+  color: #c7e7f0;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.methodTabs {
+  margin-top: 24px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.methodBtn {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: #eafcff;
+  padding: 12px 18px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 800;
+  transition: 0.25s ease;
+}
+
+.methodBtn:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.activeMethod {
+  background: linear-gradient(135deg, #2cffb7, #42d7ff);
+  color: #021015;
+  border: none;
+  box-shadow:
+    0 10px 20px rgba(44, 255, 183, 0.2),
+    0 8px 18px rgba(66, 215, 255, 0.14);
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 26px;
+}
+
+.fieldFull {
+  grid-column: 1 / -1;
+}
+
+.formGrid label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #bde2ec;
+}
+
+.formGrid input,
+.formGrid select {
+  width: 100%;
+  padding: 14px 15px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.07);
+  color: #000000;
+  outline: none;
+  font-size: 14px;
+  transition: 0.25s ease;
+  box-sizing: border-box;
+}
+
+.formGrid input::placeholder {
+  color: rgba(234, 252, 255, 0.4);
+}
+
+.formGrid input:hover,
+.formGrid select:hover {
+  border-color: rgba(66, 215, 255, 0.28);
+  box-shadow: 0 0 0 3px rgba(66, 215, 255, 0.1);
+}
+
+.formGrid input:focus,
+.formGrid select:focus {
+  border-color: rgba(44, 255, 183, 0.55);
+  box-shadow:
+    0 0 0 4px rgba(44, 255, 183, 0.16),
+    0 8px 20px rgba(0, 0, 0, 0.22);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.upiApps {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.upiApp {
+  padding: 16px 10px;
+  text-align: center;
+  border-radius: 16px;
+  font-weight: 800;
+  color: #ecfbff;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: 0.25s ease;
+  cursor: pointer;
+}
+
+.upiApp:hover {
+  transform: translateY(-2px);
+  border-color: rgba(44, 255, 183, 0.22);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.secureBox {
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 18px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.secureIcon {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(44, 255, 183, 0.18), rgba(66, 215, 255, 0.18));
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.secureBox strong {
+  display: block;
+  color: #f4fcff;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.secureBox p {
+  margin: 0;
+  color: #c8eaf2;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.payBtn {
+  width: 100%;
+  margin-top: 24px;
+  padding: 16px;
+  border: none;
+  border-radius: 18px;
+  font-size: 16px;
+  font-weight: 900;
+  cursor: pointer;
+  color: #021015;
+  background: linear-gradient(135deg, #2cffb7, #42d7ff);
+  transition: 0.25s ease;
+  box-shadow:
+    0 12px 22px rgba(44, 255, 183, 0.2),
+    0 8px 18px rgba(66, 215, 255, 0.14);
+}
+
+.payBtn:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 16px 28px rgba(44, 255, 183, 0.3),
+    0 10px 20px rgba(66, 215, 255, 0.18);
+}
+
+@media (max-width: 700px) {
+  .formCard {
+    padding: 22px;
+    border-radius: 22px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .fieldFull {
+    grid-column: auto;
+  }
+
+  .upiApps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .wrapper {
+    padding: 0 14px;
+  }
+
+  .methodTabs {
+    flex-direction: column;
+  }
+
+  .upiApps {
+    grid-template-columns: 1fr;
+  }
+}

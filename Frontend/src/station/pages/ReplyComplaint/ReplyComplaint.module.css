@@ -1,0 +1,122 @@
+/* ===== PAGE ===== */
+
+.page {
+  min-height: 100vh;
+  padding: 110px 25px 60px;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  font-family: "Poppins", sans-serif;
+  color: #e9f3f2;
+
+  background:
+    radial-gradient(circle at top left, rgba(72,190,170,.16) 0%, transparent 28%),
+    radial-gradient(circle at top right, rgba(98,210,190,.10) 0%, transparent 24%),
+    radial-gradient(circle at bottom center, rgba(20,70,72,.45) 0%, transparent 38%),
+    linear-gradient(135deg,#162a2b 0%,#1b3031 30%,#213a3a 65%,#1c3131 100%);
+}
+
+
+/* ===== CARD ===== */
+
+.card {
+  width: 100%;
+  max-width: 700px;
+
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(18px);
+
+  border-radius: 20px;
+  padding: 30px;
+
+  border: 1px solid rgba(173,236,226,0.12);
+
+  box-shadow:
+    0 20px 60px rgba(0,0,0,0.35),
+    inset 0 0 12px rgba(255,255,255,0.03);
+}
+
+
+/* ===== HEADING ===== */
+
+.title {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 20px;
+
+  background: linear-gradient(90deg,#3ea596,#57e0c7,#9ffcf0);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+
+/* ===== INFO TEXT ===== */
+
+.info {
+  margin-bottom: 15px;
+  font-size: 15px;
+  color: rgba(233,243,242,.85);
+}
+
+.label {
+  font-weight: 600;
+  color: #57e0c7;
+}
+
+
+/* ===== TEXTAREA ===== */
+
+.textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 12px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(173,236,226,0.12);
+
+  background: rgba(8,25,26,0.35);
+  color: white;
+
+  resize: none;
+  font-size: 14px;
+  outline: none;
+
+  margin-top: 10px;
+
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.textarea::placeholder {
+  color: rgba(224,242,239,0.45);
+}
+
+.textarea:focus {
+  border-color: rgba(87,224,199,0.36);
+  box-shadow: 0 0 0 3px rgba(87,224,199,0.10);
+}
+
+
+/* ===== BUTTON ===== */
+
+.submitBtn {
+  margin-top: 18px;
+  padding: 10px 20px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: linear-gradient(135deg,#2f8f83,#3ea596);
+  color: #f4fffd;
+
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.submitBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(62,165,150,0.35);
+}

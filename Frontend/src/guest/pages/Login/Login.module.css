@@ -1,0 +1,75 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.card {
+  width: 360px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.field label {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.field input {
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  color: #000000;
+}
+
+.field input:focus {
+  border-color: #1d2671;
+}
+
+.button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 10px;
+  background: #1d2671;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #141b52;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 13px;
+  color: #555;
+}
+
+.footer span {
+  color: #1d2671;
+  font-weight: 600;
+  cursor: pointer;
+}

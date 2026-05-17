@@ -1,0 +1,111 @@
+.page {
+  margin-left: 220px;
+  margin-top: 80px;
+  padding: 28px;
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 10% 10%, #e8f0ff 0%, transparent 60%),
+              radial-gradient(900px 500px at 90% 0%, #ffe8f2 0%, transparent 55%),
+              #f6f8fc;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.title {
+  font-size: 44px;
+  font-weight: 800;
+  margin: 0;
+  color: #111827;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  margin: 8px 0 0;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(229, 231, 235, 0.8);
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(17, 24, 39, 0.08);
+  padding: 18px;
+  backdrop-filter: blur(10px);
+}
+
+.tableWrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 12px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.table th {
+  background: linear-gradient(180deg, #f8fafc, #eef2ff);
+  color: #374151;
+  font-size: 12.5px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  padding: 14px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #eef2f7;
+  color: #111827;
+  font-size: 14.5px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.table tbody tr:nth-child(even) {
+  background: #fbfdff;
+}
+
+.table tbody tr:hover {
+  background: #f3f7ff;
+  transition: 0.2s;
+}
+
+.titleCell {
+  font-weight: 700;
+  color: #0f172a;
+  max-width: 180px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.contentCell {
+  max-width: 280px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #334155;
+}
+
+.dateCell {
+  color: #475569;
+  font-size: 13.5px;
+  white-space: nowrap;
+}
+
+.empty {
+  padding: 28px !important;
+  color: #6b7280;
+  font-weight: 600;
+}

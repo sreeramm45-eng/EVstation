@@ -1,0 +1,345 @@
+/* ================= PAGE ================= */
+.page {
+  min-height: 100vh;
+  padding-top: 92px;
+  padding-bottom: 60px;
+  background:
+    radial-gradient(circle at top left, rgba(0, 195, 255, 0.14), transparent 28%),
+    radial-gradient(circle at top right, rgba(0, 195, 255, 0.14), transparent 30%),
+    radial-gradient(circle at bottom center, rgba(255, 255, 255, 0.05), transparent 22%),
+    linear-gradient(135deg, #06131a 0%, #0a1f2b 45%, #041017 100%);
+  color: #f4fbff;
+}
+
+/* ================= HERO ================= */
+.hero {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 22px 10px;
+}
+
+.heroCard {
+  border-radius: 28px;
+  padding: 30px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.12),
+    rgba(255, 255, 255, 0.05)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(18px);
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.heroCard::before {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  top: -90px;
+  right: -70px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 255, 170, 0.22), transparent 70%);
+  filter: blur(10px);
+  pointer-events: none;
+}
+
+.heroCard::after {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  bottom: -100px;
+  left: -60px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 195, 255, 0.18), transparent 70%);
+  filter: blur(12px);
+  pointer-events: none;
+}
+
+.heroCard > * {
+  position: relative;
+  z-index: 1;
+}
+
+.heroLeft {
+  flex: 1;
+}
+
+.kicker {
+  font-size: 12px;
+  opacity: 0.95;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #7cf7d4;
+  font-weight: 800;
+}
+
+.title {
+  font-size: 38px;
+  font-weight: 900;
+  margin: 10px 0;
+  line-height: 1.2;
+  color: #ffffff;
+  text-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+}
+
+.subtitle {
+  opacity: 0.94;
+  line-height: 1.75;
+  max-width: 720px;
+  color: #cbeaf3;
+  font-size: 15px;
+}
+
+.heroBtns {
+  display: flex;
+  gap: 14px;
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+
+.trustRow {
+  display: flex;
+  gap: 14px;
+  margin-top: 18px;
+  font-size: 12px;
+  opacity: 0.96;
+  flex-wrap: wrap;
+  color: #dffaff;
+}
+
+.heroRight {
+  width: 250px;
+}
+
+.heroImg {
+  width: 100%;
+  border-radius: 22px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.03)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 14px;
+  box-shadow:
+    0 0 30px rgba(0, 255, 170, 0.12),
+    0 0 60px rgba(0, 195, 255, 0.08);
+}
+
+/* ================= BUTTONS ================= */
+.primaryBtn,
+.secondaryBtn {
+  padding: 13px 20px;
+  border-radius: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.28s ease;
+  font-size: 14px;
+}
+
+.primaryBtn {
+  border: none;
+  color: #031015;
+  background: linear-gradient(135deg, #2cffb7, #42d7ff);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
+}
+
+.primaryBtn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow:
+    0 12px 30px rgba(44, 255, 183, 0.28),
+    0 8px 24px rgba(66, 215, 255, 0.22);
+}
+
+.secondaryBtn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ecfbff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.secondaryBtn:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 255, 255, 0.13);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+}
+
+/* ================= STATS SECTION ================= */
+.dashboardSection {
+  max-width: 1200px;
+  margin: 38px auto 0;
+  padding: 0 22px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.statCard {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.04)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 24px;
+  padding: 24px 20px;
+  text-align: center;
+  backdrop-filter: blur(14px);
+  transition: 0.28s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
+}
+
+.statCard:hover {
+  transform: translateY(-7px);
+  border-color: rgba(44, 255, 183, 0.32);
+  box-shadow:
+    0 14px 34px rgba(44, 255, 183, 0.12),
+    0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+.statCard h3 {
+  font-size: 32px;
+  font-weight: 950;
+  margin: 0;
+  background: linear-gradient(135deg, #2cffb7, #42d7ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.statCard p {
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.95;
+  color: #c9e9f2;
+  line-height: 1.65;
+}
+
+/* ================= ACTIONS ================= */
+.insightSection {
+  max-width: 1200px;
+  margin: 54px auto 0;
+  padding: 0 22px;
+}
+
+.sectionTitle {
+  font-size: 21px;
+  font-weight: 900;
+  margin-bottom: 18px;
+  color: #f3fdff;
+}
+
+.insightGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.insightCard {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.04)
+  );
+  border-radius: 24px;
+  padding: 26px 22px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: 0.3s ease;
+  cursor: pointer;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.14);
+}
+
+.insightCard:hover {
+  transform: translateY(-8px);
+  border-color: rgba(66, 215, 255, 0.34);
+  box-shadow:
+    0 16px 36px rgba(66, 215, 255, 0.14),
+    0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+.cardIcon {
+  font-size: 32px;
+  margin-bottom: 12px;
+  filter: drop-shadow(0 8px 14px rgba(0, 255, 170, 0.18));
+}
+
+.insightCard h4 {
+  margin: 12px 0 8px;
+  font-size: 17px;
+  font-weight: 900;
+  color: #f2fcff;
+}
+
+.insightCard p {
+  font-size: 13px;
+  opacity: 0.94;
+  color: #c6e7f1;
+  line-height: 1.65;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1000px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .insightGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .heroCard {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .heroRight {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .heroBtns {
+    justify-content: center;
+  }
+
+  .trustRow {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero,
+  .dashboardSection,
+  .insightSection {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .heroCard,
+  .statCard,
+  .insightCard {
+    border-radius: 18px;
+  }
+}

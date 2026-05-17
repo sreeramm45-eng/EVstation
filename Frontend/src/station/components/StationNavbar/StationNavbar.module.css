@@ -1,0 +1,132 @@
+/* ================= NAVBAR ================= */
+.navbar {
+  width: 100%;
+  height: 75px;
+  background: linear-gradient(
+    135deg,
+    #06141f,
+    #0b2233,
+    #0f2d44
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(0, 224, 255, 0.12);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.32);
+}
+
+/* ================= CONTAINER ================= */
+.container {
+  width: 100%;
+  padding: 0 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ================= LOGO SECTION ================= */
+.logoSection {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* ================= LOGO ================= */
+.logoCircle {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00d9ff, #009dff);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 20px;
+  box-shadow: 0 0 18px rgba(0, 217, 255, 0.45);
+  transition: 0.4s ease;
+}
+
+.logoCircle:hover {
+  transform: rotate(10deg) scale(1.08);
+  box-shadow: 0 0 28px rgba(0, 224, 255, 0.75);
+}
+
+/* ================= LOGO TEXT ================= */
+.logoText {
+  color: #f8fbff;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.logoText:hover {
+  color: #00e0ff;
+}
+
+/* ================= NAV LINKS ================= */
+.navLinks {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+/* ================= BUTTON STYLE ================= */
+.homeBtn {
+  position: relative;
+  background: linear-gradient(135deg, #00d9ff, #007cf0);
+  border: none;
+  padding: 9px 20px;
+  color: #04131d;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  overflow: hidden;
+  text-decoration: none;
+  box-shadow: 0 10px 24px rgba(0, 124, 240, 0.24);
+}
+
+/* Glow Hover Effect */
+.homeBtn::before {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.34),
+    transparent
+  );
+  transition: 0.5s;
+}
+
+.homeBtn:hover::before {
+  width: 100%;
+}
+
+.homeBtn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 14px 28px rgba(0, 157, 255, 0.34);
+}
+
+/* Active Click */
+.homeBtn:active {
+  transform: scale(0.96);
+}
+
+/* ================= LINK RESET ================= */
+.Link {
+  text-decoration: none;
+  color: inherit;
+}

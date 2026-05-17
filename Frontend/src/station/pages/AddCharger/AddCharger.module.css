@@ -1,0 +1,225 @@
+/* =========================
+   PAGE BACKGROUND
+========================= */
+.page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #eaf8ff;
+  background:
+    radial-gradient(circle at top left, rgba(0, 224, 255, 0.16) 0%, transparent 28%),
+    radial-gradient(circle at top right, rgba(0, 153, 255, 0.10) 0%, transparent 24%),
+    radial-gradient(circle at bottom center, rgba(8, 34, 56, 0.45) 0%, transparent 38%),
+    linear-gradient(135deg, #071520 0%, #0b2233 30%, #12314a 65%, #0c2438 100%);
+}
+
+/* =========================
+   CARD
+========================= */
+.card {
+  max-width: 920px;
+  margin: 100px auto;
+  padding: 26px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(128, 224, 255, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    0 18px 48px rgba(0, 0, 0, 0.30),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.03);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(
+    120deg,
+    rgba(0, 224, 255, 0.14),
+    rgba(0, 153, 255, 0.10),
+    rgba(255, 255, 255, 0.03)
+  );
+  filter: blur(28px);
+  opacity: 0.78;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================
+   TOP SECTION
+========================= */
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+  padding: 16px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(128, 224, 255, 0.10);
+}
+
+.tag {
+  margin: 0 0 6px;
+  color: #8feaff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+  color: #f4fbff;
+}
+
+.backBtn {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(128, 224, 255, 0.12);
+  background: rgba(255, 255, 255, 0.06);
+  color: #eaf8ff;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.backBtn:hover {
+  background: rgba(255, 255, 255, 0.10);
+  transform: translateY(-2px);
+}
+
+/* =========================
+   FORM GRID
+========================= */
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* =========================
+   FORM GROUP
+========================= */
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   LABELS
+========================= */
+.formGroup label {
+  font-size: 13px;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: rgba(214, 241, 255, 0.72);
+  letter-spacing: 0.3px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(128, 224, 255, 0.12);
+  background: rgba(5, 18, 28, 0.40);
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.formGroup input::placeholder,
+.formGroup textarea::placeholder {
+  color: rgba(214, 241, 255, 0.45);
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  border-color: rgba(0, 224, 255, 0.36);
+  box-shadow: 0 0 0 3px rgba(0, 224, 255, 0.10);
+  background: rgba(5, 18, 28, 0.52);
+}
+
+.formGroup select option {
+  color: #111;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+.actions {
+  margin-top: 24px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.primaryBtn {
+  min-width: 180px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  background: linear-gradient(135deg, #00d9ff, #007cf0);
+  color: #04131d;
+  box-shadow: 0 10px 24px rgba(0, 124, 240, 0.28);
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.primaryBtn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.primaryBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 800px) {
+  .card {
+    margin: 80px auto;
+    padding: 20px;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .backBtn {
+    width: 100%;
+  }
+
+  .actions {
+    justify-content: stretch;
+  }
+
+  .primaryBtn {
+    width: 100%;
+  }
+}

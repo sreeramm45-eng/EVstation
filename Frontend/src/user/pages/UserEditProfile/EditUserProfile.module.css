@@ -1,0 +1,305 @@
+/* ================= PAGE ================= */
+
+.page {
+  min-height: 100vh;
+  padding-top: 92px;
+  padding-bottom: 60px;
+  background:
+    radial-gradient(circle at top left, rgba(66, 215, 255, 0.10), transparent 26%),
+    radial-gradient(circle at top right, rgba(66, 215, 255, 0.10), transparent 28%),
+    radial-gradient(circle at bottom center, rgba(66, 215, 255, 0.10), transparent 20%),
+    linear-gradient(135deg, #06131a 0%, #0a1f2b 45%, #041017 100%);
+  color: #f4fbff;
+  position: relative;
+  overflow: hidden;
+}
+
+/* subtle pattern */
+
+.page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 22px 22px;
+  opacity: 0.14;
+  pointer-events: none;
+}
+
+/* ================= CARD ================= */
+
+.card {
+  width: min(860px, 95%);
+  margin: 0 auto;
+  margin-top: 20px;
+  border-radius: 26px;
+  padding: 28px;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.10),
+    rgba(255, 255, 255, 0.05)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(18px);
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.30),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  top: -90px;
+  right: -70px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(44, 255, 183, 0.18), transparent 70%);
+  filter: blur(14px);
+  pointer-events: none;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  bottom: -100px;
+  left: -60px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(66, 215, 255, 0.14), transparent 70%);
+  filter: blur(14px);
+  pointer-events: none;
+}
+
+.card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* ================= HEADER ================= */
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.titleWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 950;
+  color: #ffffff;
+  text-shadow: 0 10px 22px rgba(0, 0, 0, 0.28);
+}
+
+.subtitle {
+  font-size: 13px;
+  line-height: 1.6;
+  opacity: 0.92;
+  color: #c6e7f1;
+}
+
+.backBtn {
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.25s ease;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ecfbff;
+}
+
+.backBtn:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.13);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+}
+
+/* divider */
+
+.divider {
+  height: 1px;
+  margin: 18px 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.16),
+    transparent
+  );
+}
+
+/* ================= GRID ================= */
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fieldFull {
+  grid-column: 1 / -1;
+}
+
+/* ================= INPUTS ================= */
+
+label {
+  font-size: 12px;
+  font-weight: 800;
+  color: #b9dce8;
+  letter-spacing: 0.3px;
+}
+
+input,
+textarea {
+  border-radius: 15px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.07);
+  color: #f4fcff;
+  outline: none;
+  transition: 0.25s ease;
+  font-size: 14px;
+  backdrop-filter: blur(10px);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(233, 251, 255, 0.42);
+}
+
+/* hover */
+
+input:hover,
+textarea:hover {
+  border-color: rgba(66, 215, 255, 0.28);
+  box-shadow: 0 0 0 3px rgba(66, 215, 255, 0.10);
+}
+
+/* focus */
+
+input:focus,
+textarea:focus {
+  border-color: rgba(44, 255, 183, 0.55);
+  box-shadow: 0 0 0 4px rgba(44, 255, 183, 0.16);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+textarea {
+  min-height: 110px;
+  width: 100%;
+  resize: vertical;
+}
+
+/* ================= ACTIONS ================= */
+
+.actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  padding: 12px 18px;
+  border-radius: 14px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: 0.25s ease;
+  flex: 1;
+}
+
+.primaryBtn {
+  border: none;
+  color: #031015;
+  background: linear-gradient(135deg, #2cffb7, #42d7ff);
+  box-shadow:
+    0 10px 24px rgba(44, 255, 183, 0.20),
+    0 8px 18px rgba(66, 215, 255, 0.14);
+}
+
+.primaryBtn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow:
+    0 14px 28px rgba(44, 255, 183, 0.26),
+    0 10px 20px rgba(66, 215, 255, 0.16);
+}
+
+.secondaryBtn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ecfbff;
+}
+
+.secondaryBtn:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.13);
+}
+
+/* ================= NOTE ================= */
+
+.note {
+  margin-top: 16px;
+  padding: 13px 14px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #eafcff;
+  backdrop-filter: blur(12px);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #2cffb7;
+  box-shadow: 0 0 0 6px rgba(44, 255, 183, 0.14);
+}
+
+/* ================= LOADING ================= */
+
+.loading {
+  padding-top: 140px;
+  text-align: center;
+  font-size: 16px;
+  color: #eafcff;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .title {
+    font-size: 23px;
+  }
+
+  .top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

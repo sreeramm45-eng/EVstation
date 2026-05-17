@@ -1,0 +1,95 @@
+/* ================= PAGE ================= */
+.page {
+  min-height: 100vh;
+  padding: 110px 25px 60px;
+  background:
+    radial-gradient(circle at top left,#1e293b,#020617),
+    linear-gradient(135deg,#020617,#0f172a);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ================= TITLE ================= */
+h3 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg,#22c55e,#06b6d4,#38bdf8);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* ================= CONTAINER ================= */
+.listContainer {
+  width: 100%;
+  max-width: 1350px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(22px);
+  border-radius: 22px;
+  padding: 30px;
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow:
+      0 30px 80px rgba(0,0,0,0.7),
+      inset 0 0 40px rgba(255,255,255,0.03);
+  overflow-x: auto;
+  transition: 0.4s;
+}
+
+/* ================= TABLE ================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* ================= HEADER ================= */
+thead {
+  background: rgba(255,255,255,0.08);
+}
+
+th {
+  padding: 15px;
+  font-size: 13px;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: #cbd5f5;
+}
+
+/* ================= BODY ================= */
+td {
+  padding: 14px;
+  font-size: 14px;
+}
+
+/* ROW STYLE */
+tbody tr {
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  transition: all 0.35s ease;
+}
+
+/* HOVER MAGIC */
+tbody tr:hover {
+  background: rgba(56,189,248,0.08);
+  transform: scale(1.01);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* ================= USER IMAGE ================= */
+.userImg {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid transparent;
+  background:
+      linear-gradient(#020617,#020617) padding-box,
+      linear-gradient(135deg,#22c55e,#06b6d4) border-box;
+  transition: 0.3s;
+}
+
+.userImg:hover {
+  transform: scale(1.1);
+}
